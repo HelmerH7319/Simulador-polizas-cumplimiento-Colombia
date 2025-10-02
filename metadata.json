@@ -1,0 +1,5 @@
+{
+  "name": "Copy of Simulador de Pólizas de Seguros para Contratos de Obra Civil en Colombia",
+  "description": "Una herramienta interactiva para que contratistas de obra en Colombia puedan cotizar el costo de las pólizas de seguros exigidas en contratos estatales. El usuario ingresa los datos del contrato, selecciona las garantías requeridas y obtiene un cálculo detallado del valor total a pagar, incluyendo primas, gastos de expedición e IVA.",
+  "requestFramePermissions": []
+}
